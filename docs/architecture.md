@@ -45,50 +45,41 @@
 
 ## Структура директорій проєкту
 library-system/
-│
-├── docs/
-│   ├── architecture.md
-│   ├── architecture-diagram.png
-│   └── adr/
-│       └── 001-architecture-style.md
-│
-├── src/
-│   ├── api/
-│   │   ├── routes/
-│   │   │   ├── auth.py
-│   │   │   ├── books.py
-│   │   │   ├── borrowings.py
-│   │   │   ├── users.py
-│   │   │   └── admin.py
-│   │   └── dependencies.py
-│   │
-│   ├── services/
-│   │   ├── auth_service.py
-│   │   ├── book_service.py
-│   │   ├── borrowing_service.py
-│   │   └── email_service.py
-│   │
-│   ├── repositories/
-│   │   ├── user_repository.py
-│   │   ├── book_repository.py
-│   │   └── borrowing_repository.py
-│   │
-│   ├── models/
-│   │   ├── user.py
-│   │   ├── book.py
-│   │   └── borrowing.py
-│   │
-│   ├── schemas/
-│   │   ├── user_schema.py
-│   │   ├── book_schema.py
-│   │   └── borrowing_schema.py
-│   │
-│   └── core/
-│       ├── config.py
-│       ├── database.py
-│       └── security.py
-│
-├── tests/
-│   └── __init__.py
-│
-└── README.md 
+   docs/
+      architecture.md
+      architecture-diagram.png
+      adr/
+         001-architecture-style.md
+   src/
+      api/
+         routes/
+            auth.py
+            books.py
+            borrowings.py
+            users.py
+            admin.py
+         dependencies.py
+      services/
+         auth_service.py
+         book_service.py
+         borrowing_service.py
+         email_service.py
+      repositories/
+         user_repository.py
+         book_repository.py
+         borrowing_repository.py
+      models/
+         user.py
+         book.py
+         borrowing.py
+      schemas/
+         user_schema.py
+         book_schema.py
+         borrowing_schema.py
+      core/
+         config.py
+         database.py
+         security.py
+   tests/
+      __init__.py
+   README.md
